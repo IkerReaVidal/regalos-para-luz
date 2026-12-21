@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f37">
+  <title>Un regalo de Navidad</title>
+  <link rel="stylesheet" href="css/navidad.css">
+  <script src="js/navidad.js" defer></script>
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html">Un regalo para ti</a>
+    <nav aria-label="Navegación principal">
+      <a href="carta.html">La carta</a>
+      <a href="cumpleanos.html">Cumpleaños</a>
+    </nav>
+  </header>
+  <main>
+    <p class="eyebrow">Una sorpresa bajo el árbol</p>
+    <h1>¡Feliz Navidad!</h1>
+    <p class="intro">Que esta época te traiga momentos cálidos, mucha alegría y un poquito de magia.</p>
+    <div class="tree" aria-hidden="true">
+      <span class="star">✦</span>
+      <span class="tree-layer layer-one"></span>
+      <span class="tree-layer layer-two"></span>
+      <span class="tree-layer layer-three"></span>
+      <span class="trunk"></span>
+      <span class="ornament ornament-one"></span>
+      <span class="ornament ornament-two"></span>
+      <span class="ornament ornament-three"></span>
+    </div>
+    <section class="gift-area">
+      <button class="gift" id="gift" type="button" aria-label="Abrir el regalo de Navidad" aria-expanded="false">
+        <span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon"></span>
+      </button>
+      <div class="gift-surprise" id="gift-surprise" aria-hidden="true">
+        <img src="png/width_533.png" alt="Dos personas compartiendo un abrazo">
+        <p id="gift-message" aria-live="polite">Ojala y nos veamos pronto para darte este abrazo</p>
+      </div>
+    </section>
+    <a class="back-link" href="index.html">← Volver a los regalos</a>
+  </main>
+</body>
+</html>
